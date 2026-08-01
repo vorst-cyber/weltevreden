@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Pribadi - DeepSeek</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 AI Pribadiku</h1>
+        <p class="subtitle">Powered by DeepSeek</p>
+        
+        <!-- ===== AREA CUSTOM PROMPT ===== -->
+        <div class="prompt-area">
+            <div class="prompt-row">
+                <label for="roleSelect">🎭 Pilih Role:</label>
+                <select id="roleSelect">
+                    <option value="Asisten yang ramah dan membantu">😊 Ramah & Membantu</option>
+                    <option value="Ahli pemrograman yang detail dan teknis">💻 Ahli Koding</option>
+                    <option value="Guru yang sabar dan suka memberi analogi">📚 Guru Sabar</option>
+                    <option value="CEO startup yang ambisius dan visioner">🚀 CEO Visioner</option>
+                    <option value="Psikolog yang empati dan mendalam">🧠 Psikolog</option>
+                    <option value="Koki yang bersemangat dan suka bercanda">🍳 Koki Ceria</option>
+                    <option value="Custom (isi di bawah)">✏️ Custom</option>
+                </select>
+            </div>
+            
+            <div class="prompt-row" id="customPromptRow" style="display: none;">
+                <label for="customPrompt">✏️ Custom System Prompt:</label>
+                <textarea id="customPrompt" rows="2" placeholder="Contoh: Kamu adalah detektif swasta yang suka menebak..."></textarea>
+            </div>
+            
+            <button id="applyPromptBtn" class="apply-btn">✅ Terapkan Prompt</button>
+        </div>
+
+        <!-- ===== CHAT BOX ===== -->
+        <div id="chatBox">
+            <div class="message bot">
+                Halo! Saya AI pribadimu. Ada yang bisa dibantu?
+            </div>
+        </div>
+
+        <!-- ===== INPUT ===== -->
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Tanya apa saja..." />
+            <button id="sendBtn">Kirim</button>
+        </div>
+        <button id="clearBtn" class="clear-btn">🗑️ Hapus Chat</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
