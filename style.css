@@ -1,0 +1,96 @@
+/* ===== SEMUA CSS SEBELUMNYA TETAP ADA ===== */
+/* (copy dari jawaban sebelumnya) */
+
+/* ===== TAMBAHAN UNTUK PROMPT AREA ===== */
+.prompt-area {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.prompt-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.prompt-row label {
+    color: #8892b0;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 140px;
+}
+
+#roleSelect {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(0,0,0,0.3);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    min-width: 180px;
+}
+
+#roleSelect option {
+    background: #1a1a2e;
+    color: white;
+}
+
+#customPrompt {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(0,0,0,0.3);
+    color: white;
+    font-size: 14px;
+    resize: vertical;
+    font-family: inherit;
+    outline: none;
+}
+
+#customPrompt:focus {
+    border-color: #4f46e5;
+}
+
+.apply-btn {
+    padding: 8px 20px;
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.apply-btn:hover {
+    background: #34d399;
+    transform: scale(1.01);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .prompt-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .prompt-row label {
+        min-width: auto;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+}
